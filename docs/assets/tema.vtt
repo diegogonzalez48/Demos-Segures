@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.499
+Imagina una oficina amb un sol commutador.
+
+00:00:02.499 --> 00:00:07.260
+Hi ha els ordinadors dels treballadors, els servidors i la Wi-Fi dels convidats.
+
+00:00:07.960 --> 00:00:12.294
+Si tot va al mateix lloc, un convidat pot intentar entrar als servidors.
+
+00:00:12.294 --> 00:00:14.340
+No volem comprar tres commutadors.
+
+00:00:15.040 --> 00:00:18.683
+Amb les VLAN, un commutador es comporta com si fossin tres.
+
+00:00:18.683 --> 00:00:23.500
+Per passar de l'una a l'altra cal un encaminador, i allà decideixes qui passa.

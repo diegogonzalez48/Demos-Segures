@@ -7,7 +7,7 @@
   ![Cinc passos: tu poses el tema, la IA fa l'esborrany, tu el corregeixes, les eines en fan el vídeo i tu el mires sencer](../assets/ia-docents.svg){ width="800" }
 </figure>
 
-<video controls playsinline width="100%" src="../assets/tema.mp4"></video>
+<video controls playsinline width="100%" src="../assets/tema.mp4"><track kind="captions" srclang="ca" label="Català" src="../assets/tema.vtt" default></video>
 
 *Fet amb una sola ordre a partir de tres diapositives, en un servidor sense targeta gràfica i sense cap servei al núvol. La veu és sintètica i el vídeo ho diu: Piper, `upc_ona` (UPC, Festcat, CC BY-SA 3.0).*
 

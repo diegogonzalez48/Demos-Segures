@@ -2,7 +2,7 @@
 
 **60 minuts, en parelles.** La Marta ha lliurat aquesta demo de la botiga d'`empresa.lab`. Vint-i-cinc segons, subtítols, tot correcte. Abans de penjar-la, li dones un cop d'ull.
 
-<video controls muted playsinline width="100%" src="../../assets/dolenta.mp4"></video>
+<video controls muted playsinline width="100%" src="../assets/dolenta.mp4"></video>
 
 El fitxer és a `exemples/lab1/dolenta.mp4`. Tot és inventat.
 
