@@ -7,7 +7,7 @@
 
 <video controls muted playsinline width="100%" src="assets/demo.mp4"></video>
 
-*Una demo sencera, en vint segons. El guió que l'ha gravat té seixanta línies i es pot tornar a executar: és a la [L2](l2-terminal.md).*
+*Una demo sencera, en vint segons. El guió que l'ha gravat té una cinquantena de línies i es pot tornar a executar: és a la [L2](l2-terminal.md).*
 
 ## Ruta d'aprenentatge
 
