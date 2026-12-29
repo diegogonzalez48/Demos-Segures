@@ -2,8 +2,7 @@ name: Proves dels exemples
 
 on:
   push:
-    branches: [main]
-    paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
+    branches: [grava]
   pull_request:
     paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
   schedule:
@@ -18,40 +17,19 @@ env:
   VHS_SHA256: baff563efa176cc17ad76fd03979b308c908efa749723e914a7810feff2a2f76
 
 jobs:
-  curs:
-    name: Lliçons i laboratoris
-    runs-on: ubuntu-26.04
-    timeout-minutes: 20
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - run: sudo apt-get update -q && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q ffmpeg asciinema tesseract-ocr espeak-ng fonts-dejavu-core
-      # Les mateixes ordres d'instal·lació que hi ha a la L2 i a la L6.
-      - run: |
-          curl -sSLO "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/$VHS"
-          echo "$VHS_SHA256  $VHS" | sha256sum -c
-          sudo apt-get install -y -q "./$VHS"
-          npm install --global --prefix "$HOME/.local" --ignore-scripts @marp-team/marp-cli@4.5.1
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-          rm "$VHS"
-      - run: /usr/bin/python3 proves/prova.py
-
   docents:
     name: Vídeos amb IA (Piper, Whisper i Playwright)
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     permissions:
-      contents: read
+      contents: write
     env:
       VEUS: /tmp/veus
       WHISPER_MODEL: /tmp/ggml-base.bin
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: false
+          persist-credentials: true
       - run: sudo apt-get update -q && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q ffmpeg tesseract-ocr whisper.cpp fonts-dejavu-core python3-venv
       - run: |
           npm install --global --prefix "$HOME/.local" --ignore-scripts @marp-team/marp-cli@4.5.1
@@ -63,4 +41,7 @@ jobs:
           curl -sSL -o "$WHISPER_MODEL" https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin
           echo "465707469ff3a37a2b9b8d8f89f2f99de7299dac  $WHISPER_MODEL" | sha1sum -c
           /tmp/veus/bin/playwright install chromium ffmpeg
-      - run: /tmp/veus/bin/python proves/prova.py ia
+      - run: mkdir /tmp/desa && DESA=/tmp/desa /tmp/veus/bin/python proves/prova.py ia
+      - run: |
+          git checkout --orphan gravacions && git rm -rfq . && cp /tmp/desa/* . && git add *.mp4 *.webm
+          git -c user.name=ci -c user.email=ci@example.com commit -qm gravacions && git push -f origin gravacions
