@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">La IA proposa, tu respons</title>
+<desc id="d">Quatre passos: tu poses el tema i les fonts, la IA fa l&#x27;esborrany del guió, tu el corregeixes, i les eines locals en fan el vídeo. Abans de publicar, el tornes a mirar sencer.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">La IA proposa, tu respons</text>
+<rect x="28" y="74" width="174" height="142" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<circle cx="54" cy="102" r="13" fill="#00695c"/>
+<text x="54" y="107" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="76" y="108" font-size="18" fill="#00695c" text-anchor="start" font-weight="700">Tu</text>
+<text x="44" y="146" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">Tema i apunts</text>
+<text x="44" y="170" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">sense dades</text>
+<text x="44" y="194" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">de ningú</text>
+<polyline points="203,145 217,145" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="218" y="74" width="174" height="142" rx="12" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.5"/>
+<circle cx="244" cy="102" r="13" fill="#6a3d9a"/>
+<text x="244" y="107" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="266" y="108" font-size="18" fill="#6a3d9a" text-anchor="start" font-weight="700">IA</text>
+<text x="234" y="146" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">Esborrany</text>
+<text x="234" y="170" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">del guió i de</text>
+<text x="234" y="194" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">les diapositives</text>
+<polyline points="393,145 407,145" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="408" y="74" width="174" height="142" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<circle cx="434" cy="102" r="13" fill="#00695c"/>
+<text x="434" y="107" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="456" y="108" font-size="18" fill="#00695c" text-anchor="start" font-weight="700">Tu</text>
+<text x="424" y="146" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">Corregeixes</text>
+<text x="424" y="170" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">ordres, dades</text>
+<text x="424" y="194" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">i exemples</text>
+<polyline points="583,145 597,145" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="598" y="74" width="174" height="142" rx="12" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<circle cx="624" cy="102" r="13" fill="#0b57a4"/>
+<text x="624" y="107" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="646" y="108" font-size="18" fill="#0b57a4" text-anchor="start" font-weight="700">Eines</text>
+<text x="614" y="146" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">Vídeo, veu</text>
+<text x="614" y="170" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">i subtítols,</text>
+<text x="614" y="194" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">al teu equip</text>
+<polyline points="685,218 685,262" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="28" y="264" width="744" height="108" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="2.5"/>
+<circle cx="58" cy="294" r="13" fill="#00695c"/>
+<text x="58" y="299" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="82" y="300" font-size="18" fill="#00695c" text-anchor="start" font-weight="700">Tu: el mires sencer abans de publicar-lo</text>
+<text x="82" y="330" font-size="16" fill="#17313a" text-anchor="start" font-weight="400">És cert? Funciona l&#x27;ordre? S&#x27;hi escapa res? Diu que la veu és sintètica?</text>
+<text x="82" y="356" font-size="16" fill="#17313a" text-anchor="start" font-weight="600">Si no ho has mirat tu, no es publica.</text>
+</svg>

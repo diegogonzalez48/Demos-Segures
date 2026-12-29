@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Una demo en 90 segons</title>
+<desc id="d">Cinc parts: què vull demostrar, 10 segons; abans, 20; el canvi, 25; després, 20; i la prova que ha de fallar, 15.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="328" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Una demo en 90 segons</text>
+<rect x="29" y="74" width="80.66666666666667" height="82" rx="6" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<text x="69.33333333333334" y="109" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">Què</text>
+<text x="69.33333333333334" y="134" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">10 s</text>
+<polyline points="69.33333333333334,158 69.33333333333334,188" fill="none" stroke="#00695c" stroke-width="2" stroke-linejoin="round"/>
+<text x="70" y="204" font-size="15" fill="#00695c" text-anchor="middle" font-weight="600">Una frase</text>
+<rect x="111.66666666666667" y="74" width="163.33333333333334" height="82" rx="6" fill="#b3261e" stroke="#b3261e" stroke-width="1.5"/>
+<text x="193.33333333333334" y="109" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">Abans</text>
+<text x="193.33333333333334" y="134" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">20 s</text>
+<polyline points="193.33333333333334,158 193.33333333333334,222" fill="none" stroke="#b3261e" stroke-width="2" stroke-linejoin="round"/>
+<text x="193.33333333333334" y="238" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="600">El problema, vist</text>
+<text x="110.66666666666667" y="176" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">10</text>
+<rect x="277.0" y="74" width="204.66666666666666" height="82" rx="6" fill="#6a3d9a" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="379.3333333333333" y="109" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">Canvi</text>
+<text x="379.3333333333333" y="134" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">25 s</text>
+<polyline points="379.3333333333333,158 379.3333333333333,188" fill="none" stroke="#6a3d9a" stroke-width="2" stroke-linejoin="round"/>
+<text x="379.3333333333333" y="204" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="600">Només el que importa</text>
+<text x="276.0" y="176" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">30</text>
+<rect x="483.66666666666663" y="74" width="163.33333333333334" height="82" rx="6" fill="#0b57a4" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="565.3333333333333" y="109" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">Després</text>
+<text x="565.3333333333333" y="134" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">20 s</text>
+<polyline points="565.3333333333333,158 565.3333333333333,222" fill="none" stroke="#0b57a4" stroke-width="2" stroke-linejoin="round"/>
+<text x="565.3333333333333" y="238" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="600">La mateixa ordre</text>
+<text x="482.66666666666663" y="176" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">55</text>
+<rect x="649.0" y="74" width="122.0" height="82" rx="6" fill="#a34700" stroke="#a34700" stroke-width="1.5"/>
+<text x="710.0" y="109" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">I si…?</text>
+<text x="710.0" y="134" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">15 s</text>
+<polyline points="710.0,158 710.0,188" fill="none" stroke="#a34700" stroke-width="2" stroke-linejoin="round"/>
+<text x="710.0" y="204" font-size="15" fill="#a34700" text-anchor="middle" font-weight="600">El que ha de fallar</text>
+<text x="648.0" y="176" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">75</text>
+<rect x="28" y="262" width="744" height="46" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="290" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">«Abans» i «després» amb la mateixa ordre: si no, ningú sap què ha canviat.</text>
+</svg>

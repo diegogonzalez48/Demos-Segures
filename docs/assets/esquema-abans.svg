@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Abans: què s&#x27;hi entén?</title>
+<desc id="d">Un esquema difícil de llegir: caixes iguals, línies que es creuen, sense adreces ni zones.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="328" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Abans: què s&#x27;hi entén?</text>
+<polyline points="400,92 170,270" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="130,150 620,130" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="130,150 400,92" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="560,270 400,92" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="620,130 170,270" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="620,130 400,92" fill="none" stroke="#8a979c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="348" y="72" width="104" height="40" rx="2" fill="#ffffff" stroke="#17313a" stroke-width="1.5"/>
+<text x="400" y="98" font-size="16" fill="#17313a" text-anchor="middle" font-weight="400">FW</text>
+<rect x="78" y="130" width="104" height="40" rx="2" fill="#ffffff" stroke="#17313a" stroke-width="1.5"/>
+<text x="130" y="156" font-size="16" fill="#17313a" text-anchor="middle" font-weight="400">SRV1</text>
+<rect x="118" y="250" width="104" height="40" rx="2" fill="#ffffff" stroke="#17313a" stroke-width="1.5"/>
+<text x="170" y="276" font-size="16" fill="#17313a" text-anchor="middle" font-weight="400">Web</text>
+<rect x="568" y="110" width="104" height="40" rx="2" fill="#ffffff" stroke="#17313a" stroke-width="1.5"/>
+<text x="620" y="136" font-size="16" fill="#17313a" text-anchor="middle" font-weight="400">PC</text>
+<rect x="508" y="250" width="104" height="40" rx="2" fill="#ffffff" stroke="#17313a" stroke-width="1.5"/>
+<text x="560" y="276" font-size="16" fill="#17313a" text-anchor="middle" font-weight="400">Internet</text>
+</svg>

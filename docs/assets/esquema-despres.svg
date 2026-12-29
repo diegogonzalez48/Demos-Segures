@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Després: la mateixa xarxa</title>
+<desc id="d">La mateixa xarxa per zones: Internet, tallafocs, DMZ amb el web públic i xarxa interna amb servidors i ordinadors.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="428" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Després: la mateixa xarxa</text>
+<path d="M60 196a15 15 0 0 1 1-30a22 22 0 0 1 41-6a17 17 0 0 1 25 14a11 11 0 0 1 1 22z" fill="#f1f5f6" stroke="#48606a" stroke-width="2.2"/>
+<text x="92" y="184" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">Internet</text>
+<polyline points="136,180 236,180" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="264,180 340,180 340,122 440,122" fill="none" stroke="#a34700" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="264,180 340,180 340,290 440,290" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="250" cy="180" r="27" fill="#00695c"/><g stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M233 175h12m-5-5l5 5l-5 5M267 185h-12m5-5l-5 5l5 5"/><path d="M255 174v-11m-5 5l5-5l5 5M245 186v11m-5-5l5 5l5-5"/></g>
+<text x="250" y="228" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">fw01</text>
+<text x="250" y="248" font-size="14" fill="#48606a" text-anchor="middle" font-weight="400">Tallafocs</text>
+<rect x="400" y="64" width="372" height="118" rx="12" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<text x="416" y="88" font-size="15" fill="#a34700" text-anchor="start" font-weight="700">DMZ · 172.16.0.0/24</text>
+<polyline points="400,122 470,122" fill="none" stroke="#a34700" stroke-width="3" stroke-linejoin="round"/>
+<rect x="472" y="108" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="508" cy="114.5" r="2.4" fill="#fff"/><rect x="478" y="113.2" width="16" height="2.6" fill="#fff"/>
+<rect x="472" y="123" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="508" cy="129.5" r="2.4" fill="#fff"/><rect x="478" y="128.2" width="16" height="2.6" fill="#fff"/>
+<rect x="472" y="138" width="44" height="13" rx="2.5" fill="#a34700"/><circle cx="508" cy="144.5" r="2.4" fill="#fff"/><rect x="478" y="143.2" width="16" height="2.6" fill="#fff"/>
+<text x="530" y="126" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">web01</text>
+<text x="530" y="147" font-size="14" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">172.16.0.10</text>
+<rect x="400" y="200" width="372" height="176" rx="12" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="416" y="224" font-size="15" fill="#0b57a4" text-anchor="start" font-weight="700">Interna · 192.168.10.0/24</text>
+<polyline points="400,290 450,290" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="450,262 450,334" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="450,262 476,262" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="450,334 476,334" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round"/>
+<rect x="476" y="244" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="512" cy="250.5" r="2.4" fill="#fff"/><rect x="482" y="249.2" width="16" height="2.6" fill="#fff"/>
+<rect x="476" y="259" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="512" cy="265.5" r="2.4" fill="#fff"/><rect x="482" y="264.2" width="16" height="2.6" fill="#fff"/>
+<rect x="476" y="274" width="44" height="13" rx="2.5" fill="#0b57a4"/><circle cx="512" cy="280.5" r="2.4" fill="#fff"/><rect x="482" y="279.2" width="16" height="2.6" fill="#fff"/>
+<text x="534" y="262" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">srv01</text>
+<text x="534" y="283" font-size="14" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">192.168.10.10</text>
+<rect x="478" y="319" width="40" height="27" rx="3" fill="#0b57a4"/><rect x="482" y="323" width="32" height="19" fill="#fff"/><path d="M494 346h8v5h7v4h-22v-4h7z" fill="#0b57a4"/>
+<text x="534" y="334" font-size="15" fill="#17313a" text-anchor="start" font-weight="700">pc01</text>
+<text x="534" y="355" font-size="14" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">192.168.10.20</text>
+<text x="28" y="408" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Zones, noms, adreces i un color per a cada xarxa. Cap línia es creua.</text>
+</svg>

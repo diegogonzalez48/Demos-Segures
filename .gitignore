@@ -1,0 +1,13 @@
+site/
+.venv/
+__pycache__/
+.cache/
+# Es generen: mai al repositori
+exemples/servei/demo.*
+!exemples/servei/demo.tape
+exemples/**/*.webm
+*.cast
+*.onnx
+*.bin
+*.wav
+.env

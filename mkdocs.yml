@@ -1,0 +1,86 @@
+site_name: Demos segures
+site_description: "Demostrar que una cosa funciona en 90 segons, sense ensenyar cap contrasenya: gravar, muntar i defensar, amb una secció per a docents que volen fer vídeos amb IA"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Demos-Segures/
+repo_url: https://github.com/diegogonzalez48/Demos-Segures
+repo_name: Demos-Segures
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - "Inici": index.md
+  - "1 · Pensar":
+      - "L0 · Què vull demostrar?": l0-que.md
+      - "L1 · Pantalla neta": l1-pantalla.md
+  - "2 · Gravar":
+      - "L2 · El terminal": l2-terminal.md
+      - "L3 · L'escriptori": l3-escriptori.md
+      - "L4 · Retallar i subtitular": l4-muntatge.md
+  - "3 · Explicar":
+      - "L5 · L'esquema de la meva xarxa": l5-esquema.md
+      - "L6 · Diapositives": l6-diapositives.md
+      - "L7 · La defensa": l7-defensa.md
+  - "4 · Laboratoris":
+      - "Lab 1 · La gravació que ensenya massa": labs/lab1.md
+      - "Lab 2 · La demo del teu servei": labs/lab2.md
+  - "Docents: vídeos amb IA":
+      - "Per on començar": docents/index.md
+      - "1 · Dels apunts al vídeo": docents/apunts.md
+      - "2 · Triar una eina": docents/eines.md
+      - "3 · Un assistent que treballa per a tu": docents/agent.md
+  - "Annexos":
+      - "A · Comparativa d'eines": annexos/eines.md
+      - "B · Plantilles": annexos/plantilles.md
+      - "C · Full de referència": annexos/xuleta.md
+      - "D · Ús als mòduls": annexos/moduls.md
+  - "Bibliografia oficial": bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true

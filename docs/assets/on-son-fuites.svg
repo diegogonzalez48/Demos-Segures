@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Un vídeo té quatre llocs per on s&#x27;escapa</title>
+<desc id="d">Una fuita pot ser a la imatge, al so, als subtítols o a les metadades del fitxer. També al guió que genera el vídeo.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="468" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Un vídeo té quatre llocs per on s&#x27;escapa</text>
+<rect x="250" y="84" width="300" height="190" rx="12" fill="#1e1e2e" stroke="#17313a" stroke-width="2"/>
+<text x="270" y="124" font-size="16" fill="#ffffff" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">$ cat .env</text>
+<text x="270" y="154" font-size="16" fill="#ffb4ab" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">API_KEY=demo_9f2b…</text>
+<text x="270" y="184" font-size="16" fill="#ffffff" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">$ clear</text>
+<rect x="270" y="232" width="260" height="28" rx="4" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="400" y="251" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">«la contrasenya és…»</text>
+<rect x="28" y="84" width="208" height="90" rx="10" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.5"/>
+<circle cx="52" cy="110" r="13" fill="#b3261e"/>
+<text x="52" y="115" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="74" y="116" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">Imatge</text>
+<text x="42" y="142" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Ordres, .env, IP,</text>
+<text x="42" y="162" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">notificacions, pestanyes</text>
+<rect x="28" y="194" width="208" height="90" rx="10" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<circle cx="52" cy="220" r="13" fill="#a34700"/>
+<text x="52" y="225" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="74" y="226" font-size="17" fill="#a34700" text-anchor="start" font-weight="700">So</text>
+<text x="42" y="252" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Dir en veu alta una clau</text>
+<text x="42" y="272" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">o el nom d&#x27;algú</text>
+<rect x="564" y="84" width="208" height="90" rx="10" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.5"/>
+<circle cx="588" cy="110" r="13" fill="#6a3d9a"/>
+<text x="588" y="115" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="610" y="116" font-size="17" fill="#6a3d9a" text-anchor="start" font-weight="700">Subtítols</text>
+<text x="578" y="142" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Són un fitxer de text</text>
+<text x="578" y="162" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">a part: es poden copiar</text>
+<rect x="564" y="194" width="208" height="90" rx="10" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<circle cx="588" cy="220" r="13" fill="#0b57a4"/>
+<text x="588" y="225" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="610" y="226" font-size="17" fill="#0b57a4" text-anchor="start" font-weight="700">Metadades</text>
+<text x="578" y="252" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Autor, títol i la ruta</text>
+<text x="578" y="272" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">del teu escriptori</text>
+<rect x="28" y="316" width="744" height="126" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="48" y="348" font-size="17" fill="#00695c" text-anchor="start" font-weight="700">I si ja l&#x27;has publicat?</text>
+<circle cx="62" cy="378" r="13" fill="#00695c"/>
+<text x="62" y="383" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="84" y="384" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Canvia la clau. Ara. Tapar-la no serveix: ja l&#x27;han pogut copiar.</text>
+<circle cx="62" cy="414" r="13" fill="#00695c"/>
+<text x="62" y="419" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="84" y="420" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Després, retira el vídeo i torna&#x27;l a gravar.</text>
+</svg>
