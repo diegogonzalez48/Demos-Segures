@@ -44,7 +44,14 @@ whisper-cli -m ggml-base.bin -l ca -osrt -of subtitols veu.wav
 ```
 
 !!! warning "Corregeix-los"
-    Whisper escriu malament justament el que importa: noms d'ordres, d'equips i sigles. I de vegades s'inventa frases en els silencis. WHISPER_EXEMPLE
+    Whisper escriu malament justament el que importa: noms d'ordres, d'equips i sigles. I de vegades s'inventa frases en els silencis. 
+
+    Un cas real, amb aquest mateix model i el vídeo de la secció docent:
+
+    | Es diu | Whisper escriu |
+    | --- | --- |
+    | «Amb les **VLAN**, un commutador es comporta…» | «Amb les **blancs**, un comutador es comporta…» |
+    | «…els servidors i la **Wi-Fi** dels convidats» | «…els servidors i **l'abif i** dels convidats» |
 
 ## El semàfor
 

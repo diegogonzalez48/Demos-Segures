@@ -9,9 +9,10 @@
 sudo apt install ffmpeg espeak-ng python3-venv      # i Marp, de la L6
 python3 -m venv ~/veus && ~/veus/bin/pip install piper-tts==1.9.3
 ~/veus/bin/python -m piper.download_voices --download-dir ~/veus ca_ES-upc_ona-medium
+echo "d210b23fe4752d116136c34c47fe4777ddb78d79dd5076a50a483034d5df0e1d  $HOME/veus/ca_ES-upc_ona-medium.onnx" | sha256sum -c
 ```
 
-**Piper** és la veu. Funciona sense targeta gràfica. LLICENCIA_VEU
+**Piper** és la veu. Funciona sense targeta gràfica. La veu `upc_ona` surt d'enregistraments de la UPC amb llicència **CC BY-SA 3.0**: si publiques el vídeo, cita-la. N'hi ha prou amb «Veu sintètica: Piper, upc_ona (UPC, Festcat)» a la descripció.
 
 !!! warning "`sudo apt install piper` no és això"
     A Ubuntu, el paquet `piper` configura ratolins per a jocs. El que busques és `piper-tts`, amb `pip`.

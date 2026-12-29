@@ -9,7 +9,7 @@
 
 <video controls playsinline width="100%" src="../assets/tema.mp4"></video>
 
-*Fet amb una sola ordre a partir de tres diapositives, en un servidor sense targeta gràfica i sense cap servei al núvol. La veu és sintètica i el vídeo ho diu.*
+*Fet amb una sola ordre a partir de tres diapositives, en un servidor sense targeta gràfica i sense cap servei al núvol. La veu és sintètica i el vídeo ho diu: Piper, `upc_ona` (UPC, Festcat, CC BY-SA 3.0).*
 
 | Pàgina | Per a què | Temps |
 | --- | --- | --- |

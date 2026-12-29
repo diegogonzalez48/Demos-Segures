@@ -159,8 +159,11 @@ def ia():
         ex("whisper-cli", "-m", os.environ["WHISPER_MODEL"], "-l", "ca", "-osrt", "-of", D / "w", D / "p.wav")
         t = (D / "w.srt").read_text()
         print("   " + " / ".join(l for l in t.splitlines() if l and "-->" not in l and not l.isdigit()))
-        assert len(re.findall("-->", t)) >= 3 and "commutador" in t.lower()
+        assert len(re.findall("-->", t)) >= 3 and re.search("com+utador", t.lower())
         return f"({time.time() - t0:.0f} s)"
+
+    if os.environ.get("DESA"):      # per actualitzar els vídeos del web
+        shutil.copy(D / "p.mp4", os.environ["DESA"])
 
     @prova("Docents · Playwright grava un web amb capítols")
     def _():
@@ -168,6 +171,8 @@ def ia():
         try:
             time.sleep(1)
             ex(sys.executable, E / "docent/panell.py", D / "panell.webm")
+            if os.environ.get("DESA"):
+                shutil.copy(D / "panell.webm", os.environ["DESA"])
             text = "".join(revisa._llegeix(f) for f in fotos(D / "panell.webm", 2))
             assert "Prohibit" in text and "portada" in text.lower(), text
         finally:

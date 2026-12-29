@@ -59,8 +59,7 @@ jobs:
           python3 -m venv /tmp/veus
           /tmp/veus/bin/pip install -q piper-tts==1.9.3 playwright==1.66.0
           /tmp/veus/bin/python -m piper.download_voices --download-dir /tmp/veus ca_ES-upc_ona-medium
-          sha256sum /tmp/veus/*.onnx
-          curl -sSL https://huggingface.co/rhasspy/piper-voices/resolve/main/ca/ca_ES/upc_ona/medium/MODEL_CARD
+          echo "d210b23fe4752d116136c34c47fe4777ddb78d79dd5076a50a483034d5df0e1d  /tmp/veus/ca_ES-upc_ona-medium.onnx" | sha256sum -c
           curl -sSL -o "$WHISPER_MODEL" https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin
           echo "465707469ff3a37a2b9b8d8f89f2f99de7299dac  $WHISPER_MODEL" | sha1sum -c
           /tmp/veus/bin/playwright install chromium ffmpeg
