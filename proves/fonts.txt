@@ -1,21 +1,34 @@
 # Dominis revisats, un per línia (inclou els subdominis). Llista feta el 31/12/2026.
 # Criteri: fabricant, organisme públic o projecte oficial.
+adobe.com
+apple.com
 asciinema.org
+audacityteam.org
+blackmagicdesign.com
+blender.org
 creativecommons.org
 descript.com
 diegogonzalez48.github.io
 digital-strategy.ec.europa.eu
 elevenlabs.io
+elgato.com
 ffmpeg.org
+gimp.org
 github.com
 heygen.com
 huggingface.co
+inkscape.org
+kdenlive.org
+manim.community
 mermaid.js.org
 obsproject.com
 playwright.dev
 projectes.xtec.cat
 remotion.dev
 repositori.educacio.gencat.cat
+shotcut.org
+shure.com
+sony.com
 support.google.com
 synthesia.io
 ubuntu.com

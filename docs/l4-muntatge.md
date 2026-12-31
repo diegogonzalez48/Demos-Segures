@@ -15,7 +15,7 @@ $m uneix    tot.mp4 titol.mp4 b.mp4                    # de la mateixa mida
 $m exporta  tot.mp4 entrega.mp4 subtitols.srt          # so igualat i sense metadades
 ```
 
-L'original no es toca mai. Vols fer-ho amb ratolí? **Shotcut** (`sudo apt install shotcut`) fa el mateix. La posició d'un rectangle es veu obrint una captura del vídeo amb qualsevol editor d'imatges.
+L'original no es toca mai. Vols fer-ho amb ratolí? **Shotcut** (`sudo apt install shotcut`) fa el mateix. Per als subtítols, fes servir Whisper com aquí sota: la versió d'Ubuntu té una [fallada corregida més tard](https://www.shotcut.org/download/releasenotes/) en baixar els models. La posició d'un rectangle es veu obrint una captura del vídeo amb qualsevol editor d'imatges.
 
 ??? example "Què hi ha a dins de munta.sh"
     ```bash

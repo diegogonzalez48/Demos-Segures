@@ -18,6 +18,8 @@
 | [1 · Dels apunts al vídeo](apunts.md) | Fer-ne un avui, al teu equip | 45 min |
 | [2 · Triar una eina](eines.md) | Comparar local i núvol, amb preus i riscos | 20 min |
 | [3 · Un assistent que treballa per a tu](agent.md) | Que un agent escrigui i executi, amb límits | 45 min |
+| [4 · Si vols anar més enllà](muntatge.md) | Premiere, DaVinci i els equivalents lliures: quan val la pena | 20 min |
+| [5 · Com un youtuber professional](youtuber.md) | Idea, guió, so, muntatge, miniatura i publicació | 30 min |
 
 ## On ajuda i on no
 

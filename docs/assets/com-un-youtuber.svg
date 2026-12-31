@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">D&#x27;on surt un vídeo professional</title>
+<desc id="d">Sis passos en ordre: idea i promesa, guió, gravar amb bon so i bona llum, muntar, miniatura i títol, publicar i mirar dades. A sota, el que no canvia: cap dada d&#x27;alumnes, comprovar cada ordre i dir que hi ha IA.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">D&#x27;on surt un vídeo professional</text>
+<rect x="28" y="70" width="240" height="100" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<circle cx="54" cy="98" r="13" fill="#00695c"/>
+<text x="54" y="103" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="76" y="104" font-size="18" fill="#00695c" text-anchor="start" font-weight="700">Idea</text>
+<text x="46" y="132" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Una promesa</text>
+<text x="46" y="153" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">en una frase</text>
+<rect x="280" y="70" width="240" height="100" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<circle cx="306" cy="98" r="13" fill="#00695c"/>
+<text x="306" y="103" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="328" y="104" font-size="18" fill="#00695c" text-anchor="start" font-weight="700">Guió</text>
+<text x="298" y="132" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Ganxo, prova</text>
+<text x="298" y="153" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">i resum</text>
+<rect x="532" y="70" width="240" height="100" rx="12" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<circle cx="558" cy="98" r="13" fill="#0b57a4"/>
+<text x="558" y="103" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="580" y="104" font-size="18" fill="#0b57a4" text-anchor="start" font-weight="700">Gravar</text>
+<text x="550" y="132" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Primer el so,</text>
+<text x="550" y="153" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">després la llum</text>
+<rect x="28" y="188" width="240" height="100" rx="12" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.5"/>
+<circle cx="54" cy="216" r="13" fill="#6a3d9a"/>
+<text x="54" y="221" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="76" y="222" font-size="18" fill="#6a3d9a" text-anchor="start" font-weight="700">Muntar</text>
+<text x="46" y="250" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Treure el que</text>
+<text x="46" y="271" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">no explica res</text>
+<rect x="280" y="188" width="240" height="100" rx="12" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<circle cx="306" cy="216" r="13" fill="#a34700"/>
+<text x="306" y="221" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="328" y="222" font-size="18" fill="#a34700" text-anchor="start" font-weight="700">Portada</text>
+<text x="298" y="250" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Miniatura i títol</text>
+<text x="298" y="271" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">que diuen veritat</text>
+<rect x="532" y="188" width="240" height="100" rx="12" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<circle cx="558" cy="216" r="13" fill="#a34700"/>
+<text x="558" y="221" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<text x="580" y="222" font-size="18" fill="#a34700" text-anchor="start" font-weight="700">Publicar</text>
+<text x="550" y="250" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Capítols, subtítols</text>
+<text x="550" y="271" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">i mirar dades</text>
+<rect x="28" y="312" width="744" height="66" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="46" y="338" font-size="15" fill="#b3261e" text-anchor="start" font-weight="700">El que no canvia, per professional que sigui:</text>
+<text x="46" y="362" font-size="15" fill="#17313a" text-anchor="start" font-weight="600">Cap dada d&#x27;alumnes  ·  Cada ordre, provada  ·  Si hi ha IA, es diu</text>
+</svg>
