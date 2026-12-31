@@ -1,5 +1,7 @@
 # L2 · El terminal
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Per al terminal no cal gravar la pantalla. **VHS** executa un guió i en fa el vídeo: si t'equivoques, corregeixes una línia. **asciinema** grava el que tecleges de debò, com a text.
 

@@ -1,5 +1,7 @@
 # Lab 2 · La demo del teu servei
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 **2 hores, individual.** Tria una cosa que ja funcioni d'un altre mòdul i demostra-la en 90 segons. No es munta res de nou.
 
 Algunes idees: una regla de tallafocs (0378), una VLAN aïllada (0370), una zona DNS (0375), una còpia que es recupera (0369), un permís que ara es denega (0374), una injecció que ja no entra (C037).

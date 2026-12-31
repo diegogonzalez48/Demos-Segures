@@ -1,5 +1,7 @@
 # D · Ús als mòduls
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 | Mòdul | Què se'n fa servir |
 | --- | --- |
 | **0379** Projecte intermodular | **L5, L6, L7 i plantilla de defensa**, a l'A8; el lab 2 com a assaig |

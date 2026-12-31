@@ -1,5 +1,7 @@
 # L5 · L'esquema de la meva xarxa
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Un bon esquema es dibuixa per a algú que **no** coneix la teva xarxa. Si l'has d'explicar cinc minuts, encara no està acabat.
 

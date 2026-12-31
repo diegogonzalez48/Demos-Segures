@@ -1,5 +1,7 @@
 # L0 · Què vull demostrar?
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Una demo respon **una** pregunta. Si no la pots escriure en una frase, encara no pots gravar.
 
@@ -41,6 +43,10 @@ I si…?:   ordre → ha de fallar  |  ordre → ha de continuar anant
 ```
 
 ## Quan no cal un vídeo
+
+<figure markdown="span">
+  ![Text, captura, terminal o finestra: quina eina per a cada cas](assets/amb-que-ho-gravo.svg){ width="800" }
+</figure>
 
 - Una sortida curta i llegible: **copia-la en text**. Es pot cercar, copiar i comprovar.
 - Una pantalla amb una sola dada: una **captura**, amb una fletxa.

@@ -92,8 +92,91 @@ def docent():
     return d
 
 
+def gravo():
+    d = Dibuix("amb-que-ho-gravo", 440, "Amb què ho gravo?",
+        "Quatre casos: una sortida curta es copia com a text; una sola dada, amb una captura; el terminal, amb VHS o asciinema; "
+        "i les finestres, amb OBS.")
+    casos = (("Una sortida curta", "que es llegeix d'un cop", "Text", "Es pot cercar i copiar", TEAL, TEAL_C),
+             ("Una sola dada", "en una pantalla", "Captura", "Amb una fletxa", BLAU, BLAU_C),
+             ("Ordres al terminal", "que triguen o tenen ordre", "VHS o asciinema", "Repetible, o tal com ha anat", LILA, LILA_C),
+             ("Finestres i Windows", "o una màquina virtual", "OBS", "Grava la finestra, no la pantalla", TARONJA, TARONJA_C))
+    d.text(28, 76, "Què vull ensenyar?", 15, SUAU, "start", 600); d.text(440, 76, "Fes-ho amb…", 15, SUAU, "start", 600)
+    for i, (a, b, eina, per, c, f) in enumerate(casos):
+        y = 90 + i * 82
+        d.caixa(28, y, 330, 68, GRIS_C, VORA, 10)
+        d.text(46, y + 29, a, 17, TINTA, "start", 700); d.text(46, y + 52, b, 15, SUAU, "start")
+        d.linia([(364, y + 34), (432, y + 34)], c, 3, fletxa=True)
+        d.caixa(440, y, 332, 68, f, c, 10)
+        d.text(458, y + 29, eina, 17, c, "start", 700); d.text(458, y + 52, per, 15, anc="start")
+    return d
+
+
+def finestra():
+    d = Dibuix("finestra-o-pantalla", 400, "Grava la finestra, no la pantalla",
+        "A l'esquerra, la pantalla sencera: s'hi colen una notificació, les pestanyes i els fitxers de l'escriptori. "
+        "A la dreta, només la finestra de la demo.")
+    for x, nom, c in ((28, "Pantalla sencera", VERMELL), (416, "Només la finestra", TEAL)):
+        d.text(x, 78, nom, 17, c, "start", 700)
+        d.caixa(x, 92, 356, 210, GRIS_C if c == VERMELL else FONS, c, 10, 3, "" if c == VERMELL else "7 6")
+    d.caixa(108, 134, 196, 116, "#1e1e2e", TINTA, 8); d.text(122, 164, "$ curl web01", 15, "#ffffff", "start", mono=True)
+    d.text(122, 190, "HTTP 200", 15, "#a5d6a7", "start", mono=True)
+    d.caixa(212, 100, 164, 42, FONS, VERMELL, 6, 2); d.text(222, 118, "Missatge nou", 13, VERMELL, "start", 700)
+    d.text(222, 135, "«T'he enviat la clau»", 13, anc="start")
+    for i, s in enumerate(("notes.xlsx", "claus.txt")):
+        d.caixa(40, 152 + i * 50, 60, 24, FONS, VERMELL, 4, 1.5); d.text(70, 192 + i * 50, s, 12, VERMELL)
+    d.caixa(28, 268, 356, 34, "#dfe6e8", VERMELL, 8, 1.5); d.text(40, 290, "Correu · Banc · Moodle 2n ASIX", 14, VERMELL, "start", 600)
+    d.caixa(446, 116, 296, 162, "#1e1e2e", TINTA, 8); d.text(466, 164, "$ curl web01", 20, "#ffffff", "start", mono=True)
+    d.text(466, 200, "HTTP 200", 20, "#a5d6a7", "start", mono=True)
+    d.caixa(28, 322, 356, 56, VERMELL_C, VERMELL, 8); d.text(44, 346, "Quatre fuites per tapar", 16, VERMELL, "start", 700)
+    d.text(44, 367, "i el text surt petit", 15, anc="start")
+    d.caixa(416, 322, 356, 56, TEAL_C, TEAL, 8); d.text(432, 346, "El que no es grava, no s'ha de tapar", 16, TEAL, "start", 700)
+    d.text(432, 367, "i el text surt gran", 15, anc="start")
+    return d
+
+
+def tapar():
+    d = Dibuix("borros-o-solid", 330, "Borrós o rectangle sòlid?",
+        "Un text pixelat encara conserva la forma de les lletres i de vegades es pot reconstruir. Un rectangle sòlid no conserva res. "
+        "En tots dos casos, la clau s'ha de canviar.")
+    tons = ("#8a979c", "#c3d0d4", "#5d7079", "#e3eaec", "#a9b7bc", "#48606a", "#d5dee1")
+    for x, nom, c in ((28, "Pixelat o borrós", VERMELL), (416, "Rectangle sòlid", TEAL)):
+        d.caixa(x, 66, 356, 168, VERMELL_C if c == VERMELL else TEAL_C, c, 12)
+        d.text(x + 18, 96, nom, 17, c, "start", 700); d.text(x + 18, 138, "CLAU =", 18, anc="start", mono=True)
+    for i in range(18):
+        for j in range(3):
+            d._(f'<rect x="{124 + i * 13}" y="{118 + j * 9}" width="13" height="9" fill="{tons[(i * 3 + j * 5 + i * j) % 7]}"/>')
+    d.caixa(512, 118, 234, 27, "#000000", "#000000", 0)
+    d.text(46, 182, "La forma de les lletres hi és.", 15, anc="start"); d.text(46, 206, "De vegades es pot reconstruir.", 15, anc="start")
+    d.text(434, 182, "No en queda res.", 15, anc="start"); d.text(434, 206, "Comprova'n el primer i l'últim segon.", 15, anc="start")
+    d.caixa(28, 254, 744, 50, GRIS_C, VORA, 8)
+    d.text(44, 285, "En tots dos casos: si la clau era de debò, canvia-la. Tapar no la desfà.", 16, anc="start", pes=600)
+    return d
+
+
+def veu():
+    d = Dibuix("on-va-la-veu", 420, "On van la teva veu i la teva cara?",
+        "Amb eines locals, el guió i la veu no surten del teu equip. Amb un servei al núvol, arriben a una empresa, i has de saber si "
+        "entrena amb el que hi puges, on ho desa i com s'esborra.")
+    d.caixa(28, 66, 744, 132, TEAL_C, TEAL, 12); d.text(46, 94, "Al teu equip", 17, TEAL, "start", 700)
+    for x, s in ((46, "Guió i veu"), (296, "Marp, Piper, FFmpeg"), (576, "Vídeo")):
+        w = {46: 170, 296: 200, 576: 178}[x]
+        d.caixa(x, 108, w, 44, FONS, TEAL, 8); d.text(x + w / 2, 136, s, 16, pes=600)
+    d.linia([(220, 130), (290, 130)], TEAL, 3, fletxa=True); d.linia([(500, 130), (570, 130)], TEAL, 3, fletxa=True)
+    d.text(46, 182, "Res no surt. Pots tornar-ho a fer d'aquí a dos anys.", 15, anc="start")
+    d.caixa(28, 214, 744, 182, TARONJA_C, TARONJA, 12); d.text(46, 242, "Al núvol", 17, TARONJA, "start", 700)
+    for x, s in ((46, "Guió, veu i cara"), (576, "Vídeo")):
+        w = {46: 170, 576: 178}[x]
+        d.caixa(x, 256, w, 44, FONS, TARONJA, 8); d.text(x + w / 2, 284, s, 16, pes=600)
+    d.nuvol(396, 276, TARONJA); d.text(396, 283, "empresa", 14, pes=600)
+    d.linia([(220, 278), (352, 278)], TARONJA, 3, fletxa=True); d.linia([(442, 278), (570, 278)], TARONJA, 3, fletxa=True)
+    d.text(46, 334, "Tres preguntes abans de pujar res:", 15, TARONJA, "start", 700)
+    d.text(46, 358, "Hi entrena?  ·  On ho desa?  ·  Quina edat demana?", 16, anc="start", pes=600)
+    d.text(46, 382, "La veu i la cara no es poden canviar com una contrasenya.", 15, anc="start")
+    return d
+
+
 out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets"
 out.mkdir(parents=True, exist_ok=True)
-for f in (guio, fuites, esquema_mal, esquema_be, docent):
+for f in (guio, fuites, esquema_mal, esquema_be, docent, gravo, finestra, tapar, veu):
     d = f()
     (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")

@@ -61,6 +61,7 @@ nav:
       - "C · Full de referència": annexos/xuleta.md
       - "D · Ús als mòduls": annexos/moduls.md
   - "Bibliografia oficial": bibliografia.md
+  - "Historial de canvis": canvis.md
 markdown_extensions:
   - admonition
   - attr_list
@@ -84,3 +85,9 @@ markdown_extensions:
   - pymdownx.snippets:
       base_path: ["."]
       check_paths: true
+
+# Avís de pàgines antigues, allotjat al mateix web: cap petició a tercers.
+extra_css:
+  - assets/revisio.css
+extra_javascript:
+  - assets/revisio.js

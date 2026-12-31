@@ -37,6 +37,8 @@ jobs:
 
       # Zensical llegeix el mkdocs.yml directament.
       - run: zensical build --strict --clean
+      # Falla si s'enllaça un domini que no s'ha revisat, o si una data de revisió falta o no quadra.
+      - run: python3 proves/fonts.py && python3 proves/revisions.py --estricte
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.event_name != 'pull_request'

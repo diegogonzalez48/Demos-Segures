@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Amb què ho gravo?</title>
+<desc id="d">Quatre casos: una sortida curta es copia com a text; una sola dada, amb una captura; el terminal, amb VHS o asciinema; i les finestres, amb OBS.</desc>
+<defs><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker><marker id="f6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a3d9a"/></marker></defs>
+<rect x="1" y="1" width="798" height="438" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Amb què ho gravo?</text>
+<text x="28" y="76" font-size="15" fill="#48606a" text-anchor="start" font-weight="600">Què vull ensenyar?</text>
+<text x="440" y="76" font-size="15" fill="#48606a" text-anchor="start" font-weight="600">Fes-ho amb…</text>
+<rect x="28" y="90" width="330" height="68" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="46" y="119" font-size="17" fill="#17313a" text-anchor="start" font-weight="700">Una sortida curta</text>
+<text x="46" y="142" font-size="15" fill="#48606a" text-anchor="start" font-weight="400">que es llegeix d&#x27;un cop</text>
+<polyline points="364,124 432,124" fill="none" stroke="#00695c" stroke-width="3" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="440" y="90" width="332" height="68" rx="10" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<text x="458" y="119" font-size="17" fill="#00695c" text-anchor="start" font-weight="700">Text</text>
+<text x="458" y="142" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Es pot cercar i copiar</text>
+<rect x="28" y="172" width="330" height="68" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="46" y="201" font-size="17" fill="#17313a" text-anchor="start" font-weight="700">Una sola dada</text>
+<text x="46" y="224" font-size="15" fill="#48606a" text-anchor="start" font-weight="400">en una pantalla</text>
+<polyline points="364,206 432,206" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<rect x="440" y="172" width="332" height="68" rx="10" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="458" y="201" font-size="17" fill="#0b57a4" text-anchor="start" font-weight="700">Captura</text>
+<text x="458" y="224" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Amb una fletxa</text>
+<rect x="28" y="254" width="330" height="68" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="46" y="283" font-size="17" fill="#17313a" text-anchor="start" font-weight="700">Ordres al terminal</text>
+<text x="46" y="306" font-size="15" fill="#48606a" text-anchor="start" font-weight="400">que triguen o tenen ordre</text>
+<polyline points="364,288 432,288" fill="none" stroke="#6a3d9a" stroke-width="3" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="440" y="254" width="332" height="68" rx="10" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="458" y="283" font-size="17" fill="#6a3d9a" text-anchor="start" font-weight="700">VHS o asciinema</text>
+<text x="458" y="306" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Repetible, o tal com ha anat</text>
+<rect x="28" y="336" width="330" height="68" rx="10" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="46" y="365" font-size="17" fill="#17313a" text-anchor="start" font-weight="700">Finestres i Windows</text>
+<text x="46" y="388" font-size="15" fill="#48606a" text-anchor="start" font-weight="400">o una màquina virtual</text>
+<polyline points="364,370 432,370" fill="none" stroke="#a34700" stroke-width="3" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<rect x="440" y="336" width="332" height="68" rx="10" fill="#fdeedd" stroke="#a34700" stroke-width="1.5"/>
+<text x="458" y="365" font-size="17" fill="#a34700" text-anchor="start" font-weight="700">OBS</text>
+<text x="458" y="388" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">Grava la finestra, no la pantalla</text>
+</svg>

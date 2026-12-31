@@ -1,7 +1,13 @@
 # L3 · L'escriptori
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Per a finestres, Windows i màquines virtuals: **OBS Studio**. Grava **la finestra**, no la pantalla sencera: el que no es grava no s'ha de tapar.
+
+<figure markdown="span">
+  ![A la pantalla sencera s'hi colen una notificació, pestanyes i fitxers; a la finestra, no](assets/finestra-o-pantalla.svg){ width="800" }
+</figure>
 
 ## Preparar OBS, una vegada
 
@@ -40,6 +46,9 @@ Sempre. I mira-te'l:
 
 !!! danger "🔒 Control remot d'OBS"
     OBS porta un servidor WebSocket per controlar-lo des d'altres programes. Si no el fas servir, deixa'l **desactivat** (Eines → Configuració del servidor WebSocket). Si el fas servir, amb contrasenya.
+
+    Que només hi arribi el teu ordinador no és prou protecció: el navegador també és al teu ordinador. El 2026, una pàgina web
+    maliciosa podia executar codi així amb un altre programa ([el cas de Fusion](https://diegogonzalez48.github.io/IA-Segura/maquinari/#maquines-que-es-controlen-des-de-la-ia)).
 
 ## Comprova què has après
 
