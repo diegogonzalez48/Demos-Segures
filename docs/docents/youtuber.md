@@ -112,7 +112,7 @@ Una animació feta amb codi té el mateix avantatge que VHS: si canvia una dada,
 | **Música** | La biblioteca de YouTube | La mateixa, o una llicència pagada i guardada |
 | **Total** | **0** | **Uns 9.600 US$**, sense objectiu, trípode, interfície d'àudio ni impostos |
 
-Preus oficials dels Estats Units, del 31/12/2026. No hem provat res d'aquesta columna i no cobrem de cap marca.
+Preus oficials dels Estats Units, del 31/12/2026. No hem provat res de la columna de la dreta: són exemples, no una llista de la compra.
 
 !!! tip "En què gastaria primer, si en tinguessis"
     1. **Micròfon.** És l'únic canvi que nota tothom.
