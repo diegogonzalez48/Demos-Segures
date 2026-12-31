@@ -175,8 +175,45 @@ def veu():
     return d
 
 
+def editor():
+    d = Dibuix("quin-editor", 522, "Quin editor em convé?",
+        "Cinc casos: apunts a vídeo, amb narra.py; retallar amb ratolí, amb Shotcut; vídeos amb diverses pistes, amb Kdenlive; muntatge "
+        "seriós sense pagar, amb DaVinci Resolve; i molts vídeos amb ajuda de la IA, amb DaVinci Studio o Premiere.")
+    casos = (("Diapositives amb veu", "i poc temps", "narra.py · lliure", "Una ordre i ja està", TEAL, TEAL_C),
+             ("Retallar i subtitular", "amb ratolí", "Shotcut · lliure", "El més senzill d'aprendre", TEAL, TEAL_C),
+             ("Diverses pistes i capes", "a qualsevol sistema", "Kdenlive · lliure", "Més eines, més per aprendre", TEAL, TEAL_C),
+             ("Color, so i efectes", "amb Windows o Mac i bona gràfica", "DaVinci Resolve · gratuït", "Potent, però no és lliure", BLAU, BLAU_C),
+             ("Molts vídeos, i vols", "que la IA t'ajudi a muntar", "DaVinci Studio o Premiere", "De pagament", TARONJA, TARONJA_C))
+    d.text(28, 76, "Què vull fer?", 15, SUAU, "start", 600); d.text(440, 76, "Comença per…", 15, SUAU, "start", 600)
+    for i, (a, b, eina, per, c, f) in enumerate(casos):
+        y = 90 + i * 82
+        d.caixa(28, y, 330, 68, GRIS_C, VORA, 10)
+        d.text(46, y + 29, a, 17, TINTA, "start", 700); d.text(46, y + 52, b, 15, SUAU, "start")
+        d.linia([(364, y + 34), (432, y + 34)], c, 3, fletxa=True)
+        d.caixa(440, y, 332, 68, f, c, 10)
+        d.text(458, y + 29, eina, 17, c, "start", 700); d.text(458, y + 52, per, 15, anc="start")
+    return d
+
+
+def youtuber():
+    d = Dibuix("com-un-youtuber", 400, "D'on surt un vídeo professional",
+        "Sis passos en ordre: idea i promesa, guió, gravar amb bon so i bona llum, muntar, miniatura i títol, publicar i mirar dades. "
+        "A sota, el que no canvia: cap dada d'alumnes, comprovar cada ordre i dir que hi ha IA.")
+    passos = (("Idea", "Una promesa", "en una frase", TEAL, TEAL_C), ("Guió", "Ganxo, prova", "i resum", TEAL, TEAL_C),
+              ("Gravar", "Primer el so,", "després la llum", BLAU, BLAU_C), ("Muntar", "Treure el que", "no explica res", LILA, LILA_C),
+              ("Portada", "Miniatura i títol", "que diuen veritat", TARONJA, TARONJA_C), ("Publicar", "Capítols, subtítols", "i mirar dades", TARONJA, TARONJA_C))
+    for i, (nom, a, b, c, f) in enumerate(passos):
+        x, y = 28 + (i % 3) * 252, 70 + (i // 3) * 118
+        d.caixa(x, y, 240, 100, f, c, 12); d.numero(x + 26, y + 28, i + 1, c); d.text(x + 48, y + 34, nom, 18, c, "start", 700)
+        d.text(x + 18, y + 62, a, 15, anc="start"); d.text(x + 18, y + 83, b, 15, anc="start")
+    d.caixa(28, 312, 744, 66, GRIS_C, VORA, 10)
+    d.text(46, 338, "El que no canvia, per professional que sigui:", 15, VERMELL, "start", 700)
+    d.text(46, 362, "Cap dada d'alumnes  ·  Cada ordre, provada  ·  Si hi ha IA, es diu", 15, anc="start", pes=600)
+    return d
+
+
 out = pathlib.Path(__file__).resolve().parents[2] / "docs/assets"
 out.mkdir(parents=True, exist_ok=True)
-for f in (guio, fuites, esquema_mal, esquema_be, docent, gravo, finestra, tapar, veu):
+for f in (guio, fuites, esquema_mal, esquema_be, docent, gravo, finestra, tapar, veu, editor, youtuber):
     d = f()
     (out / f"{d.nom}.svg").write_text(d.svg(), encoding="utf-8")
