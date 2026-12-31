@@ -1,5 +1,7 @@
 # 1 · Dels apunts al vídeo
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Escrius les diapositives en Markdown i, a sota de cada una, el que s'ha de dir. Una ordre en fa el vídeo, la veu i els subtítols. **Res no surt del teu equip.**
 

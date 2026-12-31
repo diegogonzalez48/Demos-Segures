@@ -1,5 +1,7 @@
 # Vídeos amb IA, per a docents
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     La IA t'estalvia la part pesada: l'esborrany del guió, els subtítols, la veu i el muntatge. No t'estalvia **saber-ne** ni **mirar-t'ho**. Aquesta secció és per al professorat; l'alumnat fa el curs sense.
 

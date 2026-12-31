@@ -39,7 +39,7 @@ git clone https://github.com/diegogonzalez48/Demos-Segures && cd Demos-Segures
 VHS i Marp s'instal·len a la [L2](l2-terminal.md) i a la [L6](l6-diapositives.md). Tot és gratuït, i cap exercici no necessita un compte.
 
 !!! warning "Aquest contingut caduca"
-    Versions comprovades el **29/12/2026** amb Ubuntu 26.04. La [comparativa d'eines](annexos/eines.md) porta la data a dalt: si té més de sis mesos, comprova-la.
+    Versions comprovades el **31/12/2026** amb Ubuntu 26.04. Cada pàgina porta la data de revisió a dalt i avisa en vermell quan ha caducat. Què ha canviat: [historial](canvis.md).
 
 !!! note "Llicència i autoria"
     Material docent de Diego González (curs 2026-27), amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca). Les persones, claus i adreces dels exemples són inventades.

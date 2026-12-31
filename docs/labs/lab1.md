@@ -1,5 +1,7 @@
 # Lab 1 · La gravació que ensenya massa
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 **60 minuts, en parelles.** La Marta ha lliurat aquesta demo de la botiga d'`empresa.lab`. Vint-i-cinc segons, subtítols, tot correcte. Abans de penjar-la, li dones un cop d'ull.
 
 <video controls muted playsinline width="100%" src="../assets/dolenta.mp4"></video>

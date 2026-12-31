@@ -1,5 +1,7 @@
 # L4 · Retallar i subtitular
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="180">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Quatre operacions i prou: retallar, tapar, unir i exportar. I subtítols, sempre. Les transicions no demostren res.
 
@@ -23,6 +25,10 @@ L'original no es toca mai. Vols fer-ho amb ratolí? **Shotcut** (`sudo apt insta
 !!! danger "🔒 Rectangle sòlid, no borrós"
     I comprova-ho: `revisa.py b.mp4`. Si la clau surt mig segon abans del rectangle, ha sortit.
 
+<figure markdown="span">
+  ![Un text pixelat encara es pot reconstruir; un rectangle sòlid no conserva res](assets/borros-o-solid.svg){ width="800" }
+</figure>
+
 ## Subtítols
 
 Serveixen a qui no hi sent, a qui no té el català com a llengua i a qui ho mira a l'autobús. Un `.srt` és text:
@@ -42,6 +48,10 @@ echo "465707469ff3a37a2b9b8d8f89f2f99de7299dac  ggml-base.bin" | sha1sum -c
 ffmpeg -i entrega.mp4 -ar 16000 -ac 1 veu.wav
 whisper-cli -m ggml-base.bin -l ca -osrt -of subtitols veu.wav
 ```
+
+!!! note "El paquet d'Ubuntu va endarrerit"
+    Ubuntu 26.04 porta la 1.8. Una [fallada en obrir models manipulats](https://ubuntu.com/security/CVE-2026-110810) s'arregla a la
+    1.9.5, i Ubuntu encara no l'havia avaluada el 31/12/2026. Fes servir **només** el model de dalt i comprova'n l'empremta.
 
 !!! warning "Corregeix-los"
     Whisper escriu malament justament el que importa: noms d'ordres, d'equips i sigles. I de vegades s'inventa frases en els silencis. 

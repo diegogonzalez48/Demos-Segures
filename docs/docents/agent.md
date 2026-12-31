@@ -1,5 +1,7 @@
 # 3 · Un assistent que treballa per a tu
 
+<p class="revisio" data-revisio="2026-12-31" data-dies="90">Última revisió: <strong>31/12/2026</strong>. Aquest contingut caduca: comprova'l a la font oficial. <a href="https://github.com/diegogonzalez48/Demos-Segures/issues">Comunica un error</a>.</p>
+
 !!! abstract "En 1 minut"
     Totes les eines del curs són ordres i fitxers de text. Per això un agent (Claude Code, Codex, Gemini CLI…) pot escriure el guió, fer el vídeo, mirar-se'l i corregir-lo. Tu dones l'encàrrec i **aproves**.
 
@@ -48,6 +50,11 @@ Gairebé mai. MCP és una manera de connectar un agent amb un programa. Aquí el
 | Un navegador | [Playwright MCP](https://playwright.dev/mcp/tools/video), de Microsoft | Oficial. Grava vídeo amb capítols |
 | Descript, HeyGen | Els de cada empresa | Oficials. Tot passa pel seu núvol |
 | OBS, Kdenlive | N'hi ha diversos, tots de la comunitat | **No es recomanen**: donen control del teu equip a codi que ningú no respon. Per a OBS, n'hi ha prou amb començar i aturar a mà |
+
+!!! danger "🔒 «Només escolta al meu ordinador» no és una protecció"
+    El 2026, amb l'MCP d'un programa de disseny activat, n'hi havia prou de visitar una pàgina web maliciosa perquè executés codi al
+    teu equip. Tingues-los al dia i apaga'ls quan no els facis servir. El cas, a
+    [IA segura](https://diegogonzalez48.github.io/IA-Segura/maquinari/#maquines-que-es-controlen-des-de-la-ia).
 
 ## Què acostuma a fallar
 

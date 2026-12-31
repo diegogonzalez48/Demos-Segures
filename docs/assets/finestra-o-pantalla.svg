@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Grava la finestra, no la pantalla</title>
+<desc id="d">A l&#x27;esquerra, la pantalla sencera: s&#x27;hi colen una notificació, les pestanyes i els fitxers de l&#x27;escriptori. A la dreta, només la finestra de la demo.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Grava la finestra, no la pantalla</text>
+<text x="28" y="78" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">Pantalla sencera</text>
+<rect x="28" y="92" width="356" height="210" rx="10" fill="#f1f5f6" stroke="#b3261e" stroke-width="3"/>
+<text x="416" y="78" font-size="17" fill="#00695c" text-anchor="start" font-weight="700">Només la finestra</text>
+<rect x="416" y="92" width="356" height="210" rx="10" fill="#ffffff" stroke="#00695c" stroke-width="3" stroke-dasharray="7 6"/>
+<rect x="108" y="134" width="196" height="116" rx="8" fill="#1e1e2e" stroke="#17313a" stroke-width="1.5"/>
+<text x="122" y="164" font-size="15" fill="#ffffff" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">$ curl web01</text>
+<text x="122" y="190" font-size="15" fill="#a5d6a7" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">HTTP 200</text>
+<rect x="212" y="100" width="164" height="42" rx="6" fill="#ffffff" stroke="#b3261e" stroke-width="2"/>
+<text x="222" y="118" font-size="13" fill="#b3261e" text-anchor="start" font-weight="700">Missatge nou</text>
+<text x="222" y="135" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">«T&#x27;he enviat la clau»</text>
+<rect x="40" y="152" width="60" height="24" rx="4" fill="#ffffff" stroke="#b3261e" stroke-width="1.5"/>
+<text x="70" y="192" font-size="12" fill="#b3261e" text-anchor="middle" font-weight="400">notes.xlsx</text>
+<rect x="40" y="202" width="60" height="24" rx="4" fill="#ffffff" stroke="#b3261e" stroke-width="1.5"/>
+<text x="70" y="242" font-size="12" fill="#b3261e" text-anchor="middle" font-weight="400">claus.txt</text>
+<rect x="28" y="268" width="356" height="34" rx="8" fill="#dfe6e8" stroke="#b3261e" stroke-width="1.5"/>
+<text x="40" y="290" font-size="14" fill="#b3261e" text-anchor="start" font-weight="600">Correu · Banc · Moodle 2n ASIX</text>
+<rect x="446" y="116" width="296" height="162" rx="8" fill="#1e1e2e" stroke="#17313a" stroke-width="1.5"/>
+<text x="466" y="164" font-size="20" fill="#ffffff" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">$ curl web01</text>
+<text x="466" y="200" font-size="20" fill="#a5d6a7" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">HTTP 200</text>
+<rect x="28" y="322" width="356" height="56" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.5"/>
+<text x="44" y="346" font-size="16" fill="#b3261e" text-anchor="start" font-weight="700">Quatre fuites per tapar</text>
+<text x="44" y="367" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">i el text surt petit</text>
+<rect x="416" y="322" width="356" height="56" rx="8" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<text x="432" y="346" font-size="16" fill="#00695c" text-anchor="start" font-weight="700">El que no es grava, no s&#x27;ha de tapar</text>
+<text x="432" y="367" font-size="15" fill="#17313a" text-anchor="start" font-weight="400">i el text surt gran</text>
+</svg>
